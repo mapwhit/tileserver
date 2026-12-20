@@ -22,7 +22,7 @@
   },
   "formatter": {
     "enabled": true,
-    "indentStyle": "space"
+    "useEditorconfig": true
   },
   "javascript": {
     "formatter": {
@@ -48,9 +48,13 @@
   },
   "linter": {
     "enabled": true,
+    "domains": {
+      "project": "recommended"
+    },
     "rules": {
       "preset": "recommended",
       "correctness": {
+        "noUndeclaredDependencies": "error",
         "noUndeclaredVariables": "error",
         "noUnusedVariables": "error",
         "noUnusedFunctionParameters": "error"
