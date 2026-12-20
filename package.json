@@ -23,13 +23,13 @@
     "@mapwhit/mbtiles": "^2.1.0",
     "@pirxpilot/connect": "~5",
     "@pirxpilot/router": "~2",
-    "fresh": "~2",
+    "fresh": "~3",
     "ms": "~2",
     "rc": "~1",
     "server-timings": "~2"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.2"
+    "@biomejs/biome": "2.6.11"
   },
   "authors": [
     "Petr Sloup <petr.sloup@klokantech.com>",
