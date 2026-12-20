@@ -1,6 +1,5 @@
 [![NPM version][npm-image]][npm-url]
 [![Build Status][build-image]][build-url]
-[![Dependency Status][deps-image]][deps-url]
 
 # @mapwhit/tileserver
 
@@ -51,7 +50,7 @@ mbtiles = planet.mbtiles
 
 ## Documentation
 
-Most of the [tileserver-gl documentation] is relevant - specifically parts related to conig format.
+Most of the [tileserver-gl documentation] is relevant - specifically parts related to config format.
 
 
 [mbtiles]: https://wiki.openstreetmap.org/wiki/MBTiles
@@ -65,7 +64,3 @@ Most of the [tileserver-gl documentation] is relevant - specifically parts relat
 
 [build-image]: https://img.shields.io/github/actions/workflow/status/mapwhit/tileserver/check.yaml?branch=main
 [build-url]: https://github.com/mapwhit/tileserver/actions/workflows/check.yaml
-
-[deps-image]: https://img.shields.io/librariesio/release/npm/@mapwhit/tileserver
-[deps-url]: https://libraries.io/npm/@mapwhit%2Ftileserver
-
