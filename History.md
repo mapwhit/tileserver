@@ -1,4 +1,11 @@
 
+5.0.2 / 2026-12-20
+==================
+
+ * upgrade `fresh` to 3.0.0
+ * upgrade `biome` to 2.6.11
+ * soft dependency update
+
 5.0.1 / 2026-10-21
 ==================
 
